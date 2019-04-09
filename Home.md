@@ -21,4 +21,5 @@ https://nginx.org/en/docs/http/ngx_http_core_module.html#server
 https://nginx.org/en/docs/beginners_guide.html#proxy
 * (Nginx) [Person with similar problem](https://stackoverflow.com/questions/42589781/django-nginx-emerg-open-etc-nginx-proxy-params-failed-2-no-such-file).
 
-
+Misc
+* [Find a bit of text inside a file](https://winaero.com/blog/find-files-containing-text-linux/).
