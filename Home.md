@@ -14,9 +14,9 @@ Gunicorn as a SystemD service
 https://bartsimons.me/gunicorn-as-a-systemd-service/
 
 [Nginx Documentation](https://nginx.org/en/docs/)
-(Nginx) Module ngx_ht* tp_core_module
+* (Nginx) Module ngx_http_core_module
 https://nginx.org/en/docs/http/ngx_http_core_module.html#server
-(Nginx) Beginner’s Guide
+* (Nginx) Beginner’s Guide
 https://nginx.org/en/docs/beginners_guide.html#proxy
 
 
