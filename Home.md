@@ -19,5 +19,6 @@ The part that interests me is: Creating systemd Socket and Service Files for Gun
 https://nginx.org/en/docs/http/ngx_http_core_module.html#server
 * (Nginx) Beginner’s Guide
 https://nginx.org/en/docs/beginners_guide.html#proxy
+* (Nginx) [Person with similar problem](https://stackoverflow.com/questions/42589781/django-nginx-emerg-open-etc-nginx-proxy-params-failed-2-no-such-file).
 
 
