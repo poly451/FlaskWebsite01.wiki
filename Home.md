@@ -23,3 +23,4 @@ https://nginx.org/en/docs/beginners_guide.html#proxy
 
 Misc
 * [Find a bit of text inside a file](https://winaero.com/blog/find-files-containing-text-linux/). grep -iRl "text" ./
+* This was the article that gave me the last piece of the puzzle: http://docs.gunicorn.org/en/latest/deploy.html
